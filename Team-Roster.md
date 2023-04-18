@@ -1,5 +1,12 @@
 ## Jiarui Liu
 
+- Make some of the project proposal slides.
+- Design the story map with my teammates.
+- Implement web requests in frontend.
+- Do integration tests and fix frontend bugs.
+- Write the usability test script with my teammates.
+- Conduct the user test with my teammates.
+
 ## Xingran Shen
 > Responsible for implementing part of the APIs of the backend.
 >
