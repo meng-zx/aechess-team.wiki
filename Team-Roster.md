@@ -51,3 +51,10 @@
 * Record the MVP demo.
 
 ## Zixiang Meng
+* Design the whole project's structure.
+* Set up the frontend as a Unity project.
+* Designed and implemented game logics in the frontend.
+* Use Vuforia Engine to track markers and implement AR function.
+* Record and show the Skeletal demo video.
+* Conduct user test and integrate the videos.
+* Document the project's setup and api in Wiki.
