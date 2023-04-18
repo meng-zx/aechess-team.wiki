@@ -17,6 +17,14 @@
 
 ## Xuye He
 
+* Set up back-end development environment.
+* Implement part of the APIs of the backend.
+* Write test scripts for back-end that simulates front-end requests.
+* Conduct integration tests between back-end and front-end.
+* Build customer profile and part of the proposal slides.
+* Design and conduct usability tests.
+* Record the Skeletal and MVP demo videos.
+
 ## Yanjun Li
 
 * Design and iterate Figma prototype through development process.
