@@ -19,11 +19,11 @@
 
 ## Yanjun Li
 
-* Responsible for designing and iterating Figma prototype through development process
-* Responsible for implementing Figma prototype through development process
-* Responsible for designing and conducting the mock interview demo video with my teammates.
-* Responsible for conducting skeleton product presentation.
-* Responsible for documenting and illustrating UI/UX Views in the wiki.
+* Design and iterate Figma prototype through development process.
+* Implement part of web request calls in the backend server.
+* Design and conduct the user tests with my teammates.
+* Conduct skeleton product presentation.
+* Document and illustrate UI/UX Views in the wiki.
 
 ## Yi Xia 
 
