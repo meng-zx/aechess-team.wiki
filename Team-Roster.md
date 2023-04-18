@@ -42,6 +42,13 @@
 
 ## Yi Xia 
 
+
+* Implement part of the web request calls of the backend.
+* Conduct part of the usability tests.
+* Conduct the skeletal and final presentation.
+* Record the UI Screen Mockup with my teammates.
+* Create the user interview questionnaire and the storyboard with my teammates.
+
 ## Zhiyuan Chen
 
 * Implement the database schema and database-related scripts (init, clear, drop).
