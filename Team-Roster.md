@@ -23,4 +23,10 @@
 
 ## Zhiyuan Chen
 
+* Implement the database schema and database-related scripts (init, clear, drop).
+* Implement part of the APIs of the backend.
+* Do integration tests and fix backend bugs.
+* Write the usability test script with my teammates.
+* Record the MVP demo.
+
 ## Zixiang Meng
